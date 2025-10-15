@@ -4,7 +4,7 @@ This is a REST API for managing events and user registrations using Node.js, Exp
 
 ## Setup Instructions
 
-1. Clone the repo: `git clone https://github.com/T-Lak23/event-management.git`
+1. Clone the repo: `git clone https://github.com/T-Lak23/event-management-node.git`
 2. Install dependencies: `npm install`
 3. Create `.env` with `MONGO_URI=your-mongo-uri` and `PORT=3000`
 4. Run: `npm run dev`
